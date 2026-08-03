@@ -1,0 +1,39 @@
+---
+manufacturer: Palo Alto
+model: ION 2000
+slug: palo-alto-ion-networks-2000
+part_number: ION-2000
+u_height: 0
+is_full_depth: false
+subdevice_role: child
+weight: 2.64
+weight_unit: lb
+airflow: passive
+front_image: true
+rear_image: true
+comments: '[ion 2000 datasheet](https://docs.paloaltonetworks.com/hardware/ion-2000-hardware-reference/ion-2000-overview)'
+power-ports:
+  - name: PS1
+    type: dc-terminal
+    description: DC barrel jack
+console-ports:
+  - name: console
+    type: rj-45
+interfaces:
+  - name: Controller 1
+    type: 1000base-t
+  - name: Port 1
+    type: 1000base-t
+    description: Bypass pair optional
+  - name: Port 2
+    type: 1000base-t
+    description: Bypass pair optional, default dhcp-enabled port
+  - name: Port 3
+    type: 1000base-t
+    description: Bypass pair optional, default dhcp-enabled port
+  - name: Port 4
+    type: 1000base-t
+    description: Bypass pair optional, fail-to-wire pair with 5
+  - name: Port 5
+    type: 1000base-t
+    description: Bypass pair optional, fail-to-wire pair with 4

@@ -2,11 +2,14 @@
 manufacturer: Palo Alto Networks
 model: ION 9000
 slug: palo-alto-networks-ion-9000
+part_number: ION-9000
 u_height: 1
 is_full_depth: true
 weight: 21.38
 weight_unit: lb
 airflow: front-to-rear
+front_image: true
+rear_image: true
 comments: '[ION 9000 specifications](https://docs.paloaltonetworks.com/hardware/ion-9000-hardware-reference/ion-9000-overview/ion-9000-device-specifications)'
 power-ports:
   - name: PS1

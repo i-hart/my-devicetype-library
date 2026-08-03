@@ -1,0 +1,70 @@
+---
+manufacturer: Palo Alto
+model: ION 3000
+slug: palo-alto-networks-ion-3000
+part_number: ION-3000
+u_height: 1
+is_full_depth: true
+weight: 8.80
+weight_unit: lb
+airflow: front-to-rear
+front_image: true
+rear_image: true
+comments: '[ION 3000 specifications](https://docs.paloaltonetworks.com/hardware/ion-3000-hardware-reference/ion-3000-overview/ion-3000-device-specifications)'
+power-ports:
+  - name: PS1
+    type: iec-60320-c14
+    maximum_draw: 150
+console-ports:
+  - name: AUX
+    type: rj-45
+interfaces:
+  - name: Controller 1
+    type: 1000base-t
+  - name: Controller 2
+    type: 1000base-t
+  - name: Port 1
+    type: 1000base-t
+    label: Internet1
+    description: Bypass pair with port 2
+  - name: Port 2
+    type: 1000base-t
+    label: Bypass1
+    description: Bypass pair with port 1
+  - name: Port 3
+    type: 1000base-t
+    label: Internet2
+    description: Bypass pair with port 4
+  - name: Port 4
+    type: 1000base-t
+    label: Bypass2
+    description: Bypass pair with port 3
+  - name: Port 5
+    type: 1000base-t
+    label: WAN1
+    description: Bypass pair with port 6
+  - name: Port 6
+    type: 1000base-t
+    label: LAN1
+    description: Bypass pair with port 5
+  - name: Port 7
+    type: 1000base-t
+    label: WAN2
+    description: Bypass pair with port 8
+  - name: Port 8
+    type: 1000base-t
+    label: LAN2
+    description: Bypass pair with port 7
+  - name: Port 9
+    type: 1000base-t
+    label: WAN3
+  - name: Port 10
+    type: 1000base-t
+    label: LAN3
+  - name: Port 11
+    type: 1000base-t
+    label: WAN4
+  - name: Port 12
+    type: 1000base-t
+    label: LAN4
+

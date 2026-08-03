@@ -2,13 +2,16 @@
 manufacturer: Palo Alto Networks
 model: ION 3200
 slug: palo-alto-networks-ion-3200
+part_number: ION-3200
 u_height: 0
 is_full_depth: false
 subdevice_role: child
 weight: 8.7
 weight_unit: lb
 airflow: passive
-comments: '[ION models datasheet](https://www.paloaltonetworks.com/apps/pan/public/downloadResource?pagePath=/content/pan/en_US/resources/datasheets/prisma-sd-wan-instant-on-network-ion-device-specifications)'
+front_image: true
+rear_image: true
+comments: '[ION 3200 specifications](https://docs.paloaltonetworks.com/hardware/ion-3200-hardware-reference/ion-3200-overview/ion-3200-device-specifications)'
 power-ports:
   - name: PS1
     type: dc-terminal
